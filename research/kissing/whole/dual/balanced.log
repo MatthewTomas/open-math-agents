@@ -1,0 +1,7 @@
+Convex upper bounds checked at 1137 candidate vertices.
+fixed.json exact coefficients 467/10000 33/20 201/20 radius 37/50 classes 105 leaves 148 depth 11 margin above 641997 / 10^9
+small.json exact coefficients 109/2500 4/5 81/10 radius 63/100 classes 105 leaves 115 depth 7 margin above 1688118 / 10^9
+medium.json exact coefficients 47/1250 3/5 61/10 radius 13/25 classes 105 leaves 105 depth 0 margin above 1841639 / 10^9
+weak.json exact coefficients 29/1000 13/20 41/10 radius 39/100 classes 105 leaves 105 depth 0 margin above 3349797 / 10^9
+Verified 29 infeasible and 4094 strictly excluded rectangles at maximum depth 11
+All exact checks passed. First Fourier quantity > 1/5000

@@ -1,0 +1,11 @@
+------- 0 nonzero vertex boxes, 0 mixed inequalities
+------+ 0 nonzero vertex boxes, 0 mixed inequalities
+-----++ 0 nonzero vertex boxes, 0 mixed inequalities
+----+-+ 8 nonzero vertex boxes, 330 mixed inequalities
+----+++ 0 nonzero vertex boxes, 0 mixed inequalities
+---+--+ 21 nonzero vertex boxes, 10626 mixed inequalities
+---+-++ 13 nonzero vertex boxes, 1820 mixed inequalities
+--+--++ 35 nonzero vertex boxes, 73815 mixed inequalities
+--+-+-+ 49 nonzero vertex boxes, 270725 mixed inequalities
+Verified 357316 mixed bounds. Sum fourth powers <= (237/250) sum squares for the unit box.
+All scalar checks passed for C7 mean edge magnitude at least 0.8460105.

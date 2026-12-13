@@ -1,0 +1,6 @@
+Five-dimensional rational directions with Fourier quantity between .005 and .00501
+All-weight energy surplus above .196. Integral, half, simultaneous, isolated and edge tests pass.
+Minimum margin on the 383 earlier projection tests in 14 orders 0.1844021306372507
+Checked all 1093 nonzero sign classes in 3241 boxes at depth 10
+New margin -0.014585553817869676 linear bound 48.7298742711106 quadratic bound 317.69063255859373
+Exclusion verified for entrywise radius 29/100000

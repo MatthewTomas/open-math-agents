@@ -1,0 +1,8 @@
+m 18 base R >= 783/6140 refined R >= 11789146559/87668490240
+m 19 base R >= 429/3070 refined R >= 233582525741/1578032824320
+y lower bounds, decimal approximations 0.4173947790922247 0.4243921636087541
+All 25 direct fourth tensor contractions passed.
+Direct square check passed for 19 good rows and deficit 0
+Direct square check passed for 14 good rows and deficit 1/4
+Direct square check passed for 15 good rows and deficit 10901/42436
+Direct square check passed for 17 good rows and deficit 1/3

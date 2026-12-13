@@ -1,0 +1,4 @@
+Verified two auxiliary bounds with 13 vertices each.
+Checked 167960 sets with 181 orbit representatives.
+Standard checks: Counter({'matching': 161, 'unresolved': 12, 'direct': 8})
+Checks on the remaining orientations: Counter({'numeric': 6138, 'full star': 4, 'coherent': 2})

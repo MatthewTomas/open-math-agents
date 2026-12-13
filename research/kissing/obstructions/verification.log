@@ -1,0 +1,103 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+cc6a9517cd2b7784adb2309a6d3233b61aa869201513d9b10c938dc2b650f02b  obstructions/RowBound.lean
+'KissingRows.row_bound_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KissingRows.no_twenty_one_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KissingRows.strong_edge_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KissingRows.strong_edge_signed_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean accepted RowBound
+replaying RowBound
+Kernel replay passed for RowBound
+c07b4e59f105577689291c579c40156a632c6e0c02f00b71f12dd23722f804f3  obstructions/Wagner.lean
+'KissingWagner.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean accepted Wagner
+replaying Wagner
+Kernel replay passed for Wagner
+verify_graphs.py
+5 vertices, degree 2 : all regular, triangle-free, independence bound: [12, 12, 12]
+8 vertices, degree 3 : all regular, triangle-free, independence bound: [19355, 3360, 2520]
+Every surviving graph matches the labeling in pairs.md.
+verify_scalars.py
+Quartic Bernstein coefficients: [Fraction(1730811, 50000000), Fraction(20062569, 200000000), Fraction(489497, 6000000), Fraction(1057, 40000), Fraction(1, 20)]
+Both sets of rational scalar bounds passed.
+verify_wagner.py
+a 323/500 b 323/500 r 73/500 exact upper 374693931837/500000000000 rounded up 187347/250000
+a 323/500 b 323/500 r 1/2 exact upper 140831224053/250000000000 rounded up 22533/40000
+a 323/500 b 9841/10000 r 6301/20000 exact upper 107759507135036577/160000000000000000 rounded up 673497/1000000
+a 323/500 b 9841/10000 r 1/2 exact upper 6561051950528961/10000000000000000 rounded up 328053/500000
+a 9841/10000 b 9841/10000 r 4841/10000 exact upper 7458405227147883/10000000000000000 rounded up 745841/1000000
+a 9841/10000 b 9841/10000 r 1/2 exact upper 3744427469468961/5000000000000000 rounded up 374443/500000
+All six upper bounds passed.
+verify_robust.py
+All rational scalar comparisons passed.
+Deficit contribution < .0142, angular contribution < .0222.
+Rounding contribution < .001. Sum < .0374 versus required .05.
+verify_near.py
+3229/5000 3229/5000 729/5000 937154072012561/1250000000000000
+3229/5000 3229/5000 1/2 21997754832607/39062500000000
+3229/5000 24603/25000 3937/12500 263271127683622257/390625000000000000
+3229/5000 24603/25000 1/2 8013135680009883/12207031250000000
+24603/25000 24603/25000 12103/25000 583356956884271911/781250000000000000
+24603/25000 24603/25000 1/2 18303945949660157/24414062500000000
+All rational checks passed.
+verify_difference.py
+Distance limit 1/20000 combined error 973/20000 < 1/20
+check.py
+m 18 base R >= 783/6140 refined R >= 11789146559/87668490240
+m 19 base R >= 429/3070 refined R >= 233582525741/1578032824320
+y lower bounds, decimal approximations 0.4173947790922247 0.4243921636087541
+All 25 direct fourth tensor contractions passed.
+Direct square check passed for 19 good rows and deficit 0
+Direct square check passed for 14 good rows and deficit 1/4
+Direct square check passed for 15 good rows and deficit 10901/42436
+Direct square check passed for 17 good rows and deficit 1/3
+check_near.py
+Larger tolerance passed all exact scalar checks.
+Total bound on distance to the quarter-grid: 329207/7250000 < 1/20
+c7_certificate.py
+------- 0 nonzero vertex boxes, 0 mixed inequalities
+------+ 0 nonzero vertex boxes, 0 mixed inequalities
+-----++ 0 nonzero vertex boxes, 0 mixed inequalities
+----+-+ 8 nonzero vertex boxes, 330 mixed inequalities
+----+++ 0 nonzero vertex boxes, 0 mixed inequalities
+---+--+ 21 nonzero vertex boxes, 10626 mixed inequalities
+---+-++ 13 nonzero vertex boxes, 1820 mixed inequalities
+--+--++ 35 nonzero vertex boxes, 73815 mixed inequalities
+--+-+-+ 49 nonzero vertex boxes, 270725 mixed inequalities
+Verified 357316 mixed bounds. Sum fourth powers <= (237/250) sum squares for the unit box.
+All scalar checks passed for C7 mean edge magnitude at least 0.8460105.
+7 points
+edges 01 05 12 23 26 34 45 56 weak edges ['05', '12', '23', '45']
+edges 01 06 12 23 34 45 56 weak edges []
+edges 01 03 12 23 26 34 45 56 weak edges ['03', '12', '23']
+edges 01 03 12 16 23 25 34 45 46 weak edges ['01', '12', '23', '34', '45']
+edges 01 03 12 14 23 26 34 45 56 weak edges ['01', '03', '12', '14', '23', '34']
+edges 01 03 06 12 14 23 25 34 45 56 weak edges ['01', '03', '12', '14', '23', '25', '34', '45']
+8 points
+edges 01 03 07 12 16 23 25 34 45 46 57 67 weak edges ['01', '23', '45', '67']
+Five positive eigenvalues. The other two are zero by the formula for c.
+All probability weights have energy at least 17021159/87500000 > 3/16
+file own/incumbent.txt points 41 distinct pairs 820
+pairs strictly above dot 1/2 177
+exact maximum attained by pair 35 39 (0-indexed)
+maximum squared dot (among positive dots) 664497714175273111877586249147017512053586724769880694472682184237409/2500000000000000972041916122512444002233958370306390079496940611213348
+verified interval [0.5155570634470147004891,0.5155570634470147004892)
+status REJECTED
+file li/incumbent.txt points 41 distinct pairs 820
+pairs strictly above dot 1/2 210
+exact maximum attained by pair 2 5 (0-indexed)
+maximum squared dot (among positive dots) 13246111965074646218330257062929119908888064683461936954292361248800/50000000000000018532441867456689447030852485645688052955908367333207
+verified interval [0.5147059736407698097209,0.514705973640769809721)
+status REJECTED
+best file li/incumbent.txt
+seed6.txt sha256 8af5ef680103f8274a1d453a9d6e0b2b79a644f7a5f6d1f866bb196ae8479bfd
+dimension 6 points 73 pairs 2628 above=failures 560 equal 0
+worst pair (0-indexed) 22 37 maximum positive inner product squared 2641815591725378195415428600724055579810121095862416219774098545506161/10000000000000004004596284143180004229699280424125925006731683405258983
+verified max dot interval [0.51398595231050596656295,0.51398595231050596656296)
+status REJECT candidate
+seed7.txt sha256 2efdf751a8c90f50aa65d213fec4f1375808bd2813ff2b2e635d459d9e35007a
+dimension 7 points 127 pairs 8001 above=failures 1674 equal 0
+worst pair (0-indexed) 8 35 maximum positive inner product squared 162046056914961125286095421097099890252483504778972097358069676875/623130608175473799326252451227271975915851404365956728683476241092
+verified max dot interval [0.50995246066386376641749,0.5099524606638637664175)
+status REJECT candidate
+All checks finished.

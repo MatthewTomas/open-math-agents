@@ -1,0 +1,8 @@
+9 287 Counter({'core': 170, 'excludes17': 51, 'excludes18': 46, 'promotes3': 15, 'promotes2': 5})
+Core strong edge counts Counter({2: 48, 3: 47, 4: 25, 5: 22, 1: 13, 0: 7, 6: 6, 9: 1, 7: 1})
+10 285 Counter({'excludes18': 120, 'excludes17': 111, 'core': 43, 'promotes3': 11})
+Core strong edge counts Counter({4: 19, 6: 10, 5: 4, 2: 3, 7: 2, 0: 2, 3: 1, 10: 1, 8: 1})
+11 44 Counter({'excludes18': 34, 'excludes17': 9, 'core': 1})
+Core strong edge counts Counter({11: 1})
+12 2 Counter({'excludes18': 1, 'excludes17': 1})
+Core strong edge counts Counter()

@@ -1,0 +1,20 @@
+------- 0 nonzero boxes, 0 mixed inequalities
+------+ 0 nonzero boxes, 0 mixed inequalities
+-----++ 0 nonzero boxes, 0 mixed inequalities
+----+-+ 5 nonzero boxes, 70 mixed inequalities
+----+++ 0 nonzero boxes, 0 mixed inequalities
+---+--+ 22 nonzero boxes, 12650 mixed inequalities
+---+-++ 14 nonzero boxes, 2380 mixed inequalities
+---++++ 0 nonzero boxes, 0 mixed inequalities
+--+--++ 31 nonzero boxes, 46376 mixed inequalities
+--+-+-+ 42 nonzero boxes, 148995 mixed inequalities
+--+-+++ 19 nonzero boxes, 7315 mixed inequalities
+--++-++ 52 nonzero boxes, 341055 mixed inequalities
+--+++++ 10 nonzero boxes, 715 mixed inequalities
+-+-+-++ 63 nonzero boxes, 720720 mixed inequalities
+-+-++++ 33 nonzero boxes, 58905 mixed inequalities
+-++-+++ 73 nonzero boxes, 1282975 mixed inequalities
+-++++++ 44 nonzero boxes, 178365 mixed inequalities
++++++++ 72 nonzero boxes, 1215450 mixed inequalities
+Verified 4015971 mixed inequalities with coefficient .048 and mean penalty 1.
+All scalar inequalities passed. Completed-square lower intercept: 4506924/19140625 > .235.

@@ -1,0 +1,4 @@
+denominator 1 exact lower 177/1535 certificate lower 1153/10000
+denominator 2 exact lower 303/5495 certificate lower 2467/50000
+graph 1 01 05 12 23 26 34 45 56 leaves 3244 inequalities 51285 max depth 27
+graph 6 01 03 06 12 14 23 25 34 45 56 leaves 2114 inequalities 27545 max depth 24

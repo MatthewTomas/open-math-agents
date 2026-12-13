@@ -1,0 +1,87 @@
+7 points
+edges 01 05 12 23 26 34 45 56 weak edges ['05', '12', '23', '45']
+edges 01 06 12 23 34 45 56 weak edges []
+edges 01 03 12 23 26 34 45 56 weak edges ['03', '12', '23']
+edges 01 03 12 16 23 25 34 45 46 weak edges ['01', '12', '23', '34', '45']
+edges 01 03 12 14 23 26 34 45 56 weak edges ['01', '03', '12', '14', '23', '34']
+edges 01 03 06 12 14 23 25 34 45 56 weak edges ['01', '03', '12', '14', '23', '25', '34', '45']
+8 points
+edges 01 03 07 12 16 23 25 34 45 46 57 67 weak edges ['01', '23', '45', '67']
+Five positive eigenvalues. The other two are zero by the formula for c.
+All probability weights have energy at least 17021159/87500000 > 3/16
+R lower for 19 good rows 43720205491/270000000000 absolute product > .66014
+01 06 12 23 34 45 56 valid paths 7
+01 03 12 23 26 34 45 56 valid paths 2
+raising 33/50 to 1329/2000 positive margin 272837746882825013/738461016000000000000
+raising 1329/2000 to 417/625 positive margin 331492582680456398477/1846152540000000000000000
+raising 417/625 to 167/250 positive margin 209614454465771729870899/225360417480468750000000000
+Adjacent edge forced above and below .668. Central edge magnitude < .9785.
+Good-row lower intercept: 5475836099/33750000000 absolute product > .66033.
+Exceptional row bonus each: 143963/125000000 absolute product > 66173/100000
+Four-point contradiction across 100 intervals with gap > .0003.
+Central edge magnitude < 391/400
+denominator 1 exact lower 177/1535 certificate lower 1153/10000
+denominator 2 exact lower 303/5495 certificate lower 2467/50000
+graph 1 01 05 12 23 26 34 45 56 leaves 3244 inequalities 51285 max depth 27
+graph 6 01 03 06 12 14 23 25 34 45 56 leaves 2114 inequalities 27545 max depth 24
+denominator 1 exact lower 177/1535 certificate lower 1153/10000
+denominator 2 exact lower 303/5495 certificate lower 551/10000
+graph 4 01 03 12 16 23 25 34 45 46 leaves 14908 inequalities 183576 max depth 35
+Graph 4 replayed with endpoint sums, cofactor matrices and leading minors.
+Leaves 14908 depth 35 inequalities 183576 {'P': 133272, 'W': 18526, 'B': 20652, 'R': 11126}
+Distinct B matrices used and checked 42
+denominator 1 exact lower 177/1535 certificate lower 1153/10000
+denominator 2 exact lower 303/5495 certificate lower 551/10000
+graph 5 01 03 12 14 23 26 34 45 56 leaves 27821 inequalities 327706 max depth 39
+Graph 5 replayed with endpoint sums, cofactor matrices and leading minors.
+Leaves 27821 depth 39 inequalities 327706 {'P': 212573, 'W': 30244, 'O': 10477, 'R': 28449, 'B': 45963}
+Distinct B matrices used and checked 133
+denominator 1 exact lower 177/1535 certificate lower 1153/10000
+denominator 2 exact lower 303/5495 certificate lower 551/10000
+graph 3 01 03 12 23 26 34 45 56 leaves 10852 inequalities 134603 max depth 41
+------- 0 nonzero boxes, 0 mixed inequalities
+------+ 0 nonzero boxes, 0 mixed inequalities
+-----++ 0 nonzero boxes, 0 mixed inequalities
+----+-+ 5 nonzero boxes, 70 mixed inequalities
+----+++ 0 nonzero boxes, 0 mixed inequalities
+---+--+ 22 nonzero boxes, 12650 mixed inequalities
+---+-++ 14 nonzero boxes, 2380 mixed inequalities
+---++++ 0 nonzero boxes, 0 mixed inequalities
+--+--++ 31 nonzero boxes, 46376 mixed inequalities
+--+-+-+ 42 nonzero boxes, 148995 mixed inequalities
+--+-+++ 19 nonzero boxes, 7315 mixed inequalities
+--++-++ 52 nonzero boxes, 341055 mixed inequalities
+--+++++ 10 nonzero boxes, 715 mixed inequalities
+-+-+-++ 63 nonzero boxes, 720720 mixed inequalities
+-+-++++ 33 nonzero boxes, 58905 mixed inequalities
+-++-+++ 73 nonzero boxes, 1282975 mixed inequalities
+-++++++ 44 nonzero boxes, 178365 mixed inequalities
++++++++ 72 nonzero boxes, 1215450 mixed inequalities
+Verified 4015971 mixed inequalities with coefficient .048 and mean penalty 1.
+All scalar inequalities passed. Completed-square lower intercept: 4506924/19140625 > .235.
+------- 0 nonzero boxes, 0 mixed inequalities
+------+ 0 nonzero boxes, 0 mixed inequalities
+-----++ 0 nonzero boxes, 0 mixed inequalities
+----+-+ 5 nonzero boxes, 70 mixed inequalities
+----+++ 0 nonzero boxes, 0 mixed inequalities
+---+--+ 22 nonzero boxes, 12650 mixed inequalities
+---+-++ 14 nonzero boxes, 2380 mixed inequalities
+---++++ 0 nonzero boxes, 0 mixed inequalities
+--+--++ 31 nonzero boxes, 46376 mixed inequalities
+--+-+-+ 42 nonzero boxes, 148995 mixed inequalities
+--+-+++ 19 nonzero boxes, 7315 mixed inequalities
+--++-++ 52 nonzero boxes, 341055 mixed inequalities
+--+++++ 10 nonzero boxes, 715 mixed inequalities
+-+-+-++ 63 nonzero boxes, 720720 mixed inequalities
+-+-++++ 33 nonzero boxes, 58905 mixed inequalities
+-++-+++ 73 nonzero boxes, 1282975 mixed inequalities
+-++++++ 44 nonzero boxes, 178365 mixed inequalities
++++++++ 72 nonzero boxes, 1215450 mixed inequalities
+Verified 4015971 mixed inequalities with coefficient .048 and mean penalty .75.
+All scalar inequalities passed. Completed-square lower intercept: 4506924/19140625 > .235.
+Mode 1 rho and sigma (illustrative) 0.30797852836990414 -1.554958132087371
+Mode 2 rho and sigma (illustrative) 1.8019377358048383 0.8019377358048383
+Mode 3 rho and sigma (illustrative) 0.6431041321077906 -0.19806226419516174
+Verified 19 infeasible and 453 strictly excluded rectangles at maximum depth 7
+All exact comparisons passed. First Fourier quantity > 1/1000000000.
+All seven-point certificate checks passed.

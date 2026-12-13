@@ -1,0 +1,3 @@
+region: first Fourier energy >= 120000000 / 1000000000
+row counts {'W': 11, 'P': 35810, 'O': 23520, 'L': 22249, 'I': 17546, 'B': 70749, 'R': 9234, 'Q': 871, 'K': 2, 'E': 9806, 'M': 2561}
+verified generalized12.gz graph 2, leaves 22268 rows 192359 depth 68 matrices 383

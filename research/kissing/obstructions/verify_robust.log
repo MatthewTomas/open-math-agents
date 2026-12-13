@@ -1,0 +1,3 @@
+All rational scalar comparisons passed.
+Deficit contribution < .0142, angular contribution < .0222.
+Rounding contribution < .001. Sum < .0374 versus required .05.
